@@ -1,1 +1,1 @@
-Documentation can be found under `Documentation/`
+Documentation can be found under `AtariBreakout/Documentation/`
